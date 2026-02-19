@@ -1,0 +1,102 @@
+/* Body */
+body {
+    background-color: #0E2C40;
+    margin: 0; /* Remove espaço padrão */
+    padding-top: 70px; /* Espaço para o header fixo */
+}
+
+/* Header */
+header {
+    background: #1A4A5A;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center; /* centraliza horizontal */
+    align-items: center;     /* centraliza vertical */
+    height: 70px; 
+}
+
+/* Logo */
+.logo {
+    width: 120px;
+    margin-right: 10px;
+}
+
+/* Título do Header */
+.tituloDoHeader {
+    font-size: 20px;
+    font-family: cursive;
+    color: white;
+}
+
+/* Container dos cards */
+.cards-container {
+    display: flex;               
+    justify-content: center;          
+    gap: 20px;  
+    margin-top: 150px; 
+
+    
+}
+
+/* Cards comuns */
+.card {
+    width: 400px;
+    height: 400px;
+    display: flex;               
+    justify-content: center;
+    align-items: center;
+}
+
+/* Cards individuais */
+.card1 { 
+    background-color: #1A4A5A; 
+    background-image: url('Imagens/minecraftEducation.png');
+    background-size: 100%;       
+    background-repeat: no-repeat;
+    background-position: center; 
+}
+
+.card2 { 
+    background-color: #EFBC75;
+    background-image: url('Imagens/senacLogo.png');
+    background-size: 70%;       
+    background-repeat: no-repeat;
+    background-position: center; 
+}
+.card3 {   
+    background-color: #C1E1A7; 
+    background-image: url('Imagens/imagemBoiola.png');
+    background-size: 70%;       
+    background-repeat: no-repeat;
+    background-position: center; 
+}
+.card1-titulo {
+    color: white;
+    font-family: cursive;
+    font-size: 18px;
+    text-decoration: none;
+    margin-top: 500px;
+    
+
+}
+.card2-titulo {
+    color: white;
+    font-family: cursive;
+    font-size: 18px;
+    text-decoration: none;
+    margin-top: 500px;
+    
+
+}
+.card3-titulo {
+    color: white;
+    font-family: cursive;
+    font-size: 18px;
+    text-decoration: none;
+    margin-top: 500px;
+    
+
+}
