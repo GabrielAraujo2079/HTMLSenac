@@ -51,25 +51,25 @@ header {
 }
 
 /* Cards individuais */
-.card1 { 
+.cardMenu1 { 
     background-color: #1A4A5A; 
-    background-image: url('Imagens/minecraftEducation.png');
-    background-size: 100%;       
+    background-image: url('Imagens/TURMA.jpg');
+    background-size: 90%;       
     background-repeat: no-repeat;
     background-position: center; 
 }
 
-.card2 { 
+.cardMenu2 { 
     background-color: #EFBC75;
-    background-image: url('Imagens/senacLogo.png');
-    background-size: 70%;       
+    background-image: url('Imagens/turma2.jpg');
+    background-size: 90%;       
     background-repeat: no-repeat;
     background-position: center; 
 }
-.card3 {   
+.cardMenu3 {   
     background-color: #C1E1A7; 
-    background-image: url('Imagens/imagemBoiola.png');
-    background-size: 70%;       
+    background-image: url('Imagens/Professores.jpg');
+    background-size: 90%;       
     background-repeat: no-repeat;
     background-position: center; 
 }
